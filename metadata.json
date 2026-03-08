@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Finesteel Pro Maintenance System",
+  "description": "A comprehensive factory equipment maintenance system featuring maintenance logs, OEE calculation, downtime tracking, inventory management, and a troubleshooting knowledge base.",
+  "requestFramePermissions": []
+}
